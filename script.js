@@ -642,6 +642,18 @@ function initInteractiveHeadline() {
   headline.addEventListener('pointerleave', resetHeadline);
 }
 
+function initTopbarScrollShadow() {
+  const topbar = document.querySelector('.topbar');
+  if (!topbar) return;
+
+  const updateTopbarState = () => {
+    topbar.classList.toggle('is-scrolled', window.scrollY > 8);
+  };
+
+  updateTopbarState();
+  window.addEventListener('scroll', updateTopbarState, { passive: true });
+}
+
 renderServices();
 renderSystems();
 renderUseCases();
@@ -653,3 +665,4 @@ applyWhatsAppLinks();
 renderTurnstileWidget();
 initContactForm();
 initReveal();
+initTopbarScrollShadow();
