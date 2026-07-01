@@ -93,11 +93,7 @@ const CONFIG = {
     'assets/client-1.svg',
     'assets/client-2.svg',
     'assets/client-3.svg',
-    'assets/client-4.svg',
-    'assets/client-5.svg',
-    'assets/client-6.svg',
-    'assets/client-7.svg',
-    'assets/client-8.svg'
+
   ],
   systems: [
     {
@@ -109,8 +105,8 @@ const CONFIG = {
       tags: ['Android', 'iOS', 'App móvil', 'Operación escolar'],
       bullets: ['Consulta de información académica', 'Comunicación y seguimiento', 'Experiencia móvil clara para usuarios finales'],
       links: [
-        { label: 'App Store', url: 'https://example.com/app-store-msschool', primary: true, icon: 'apple' },
-        { label: 'Play Store', url: 'https://example.com/play-store-msschool', icon: 'android' }
+        { label: 'App Store', url: 'https://apps.apple.com/us/app/msschoolapp/id6670699054', primary: true, icon: 'apple' },
+        { label: 'Play Store', url: 'https://play.google.com/store/search?q=msschool%20app&c=apps&hl=es_419', icon: 'android' }
       ]
     },
     {
@@ -170,7 +166,9 @@ const ICONS = {
   sun: '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>',
   target: '<circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle>',
   'trending-up': '<path d="m22 7-8.5 8.5-5-5L2 17"></path><path d="M16 7h6v6"></path>',
-  workflow: '<rect width="8" height="8" x="3" y="3" rx="2"></rect><rect width="8" height="8" x="13" y="13" rx="2"></rect><path d="M7 11v4a2 2 0 0 0 2 2h4"></path>'
+  workflow: '<rect width="8" height="8" x="3" y="3" rx="2"></rect><rect width="8" height="8" x="13" y="13" rx="2"></rect><path d="M7 11v4a2 2 0 0 0 2 2h4"></path>',
+  'zoom-in': '<circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line>',
+  x: '<path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>'
 };
 
 function svg(name) {
@@ -254,7 +252,10 @@ function renderSystems() {
     .map(
       (system) => `
         <article class="system-card reveal">
-          <img class="system-shot" src="${system.image}" alt="Captura de pantalla de ${system.name}" />
+          <button type="button" class="system-shot-btn" data-image="${system.image}" data-name="${system.name}" aria-label="Ampliar captura de ${system.name}">
+            <img class="system-shot" src="${system.image}" alt="Captura de pantalla de ${system.name}" />
+            <span class="system-shot-zoom">${icon('zoom-in', 'icon')}</span>
+          </button>
           <div class="system-content">
             <div class="system-meta">
               ${icon(system.icon, 'system-icon icon')}
@@ -642,6 +643,49 @@ function initInteractiveHeadline() {
   headline.addEventListener('pointerleave', resetHeadline);
 }
 
+function initSystemLightbox() {
+  const grid = document.getElementById('systemsGrid');
+  const lightbox = document.getElementById('imageLightbox');
+  const lightboxImage = document.getElementById('lightboxImage');
+  const closeBtn = document.getElementById('lightboxClose');
+  if (!grid || !lightbox || !lightboxImage || !closeBtn) return;
+
+  let triggerElement = null;
+
+  const openLightbox = (trigger) => {
+    triggerElement = trigger;
+    lightboxImage.src = trigger.dataset.image;
+    lightboxImage.alt = `Captura de pantalla ampliada de ${trigger.dataset.name}`;
+    lightbox.classList.add('is-open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lightbox-open');
+    closeBtn.focus();
+  };
+
+  const closeLightbox = () => {
+    lightbox.classList.remove('is-open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lightbox-open');
+    lightboxImage.src = '';
+    if (triggerElement) triggerElement.focus();
+  };
+
+  grid.addEventListener('click', (event) => {
+    const trigger = event.target.closest('.system-shot-btn');
+    if (trigger) openLightbox(trigger);
+  });
+
+  closeBtn.addEventListener('click', closeLightbox);
+
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
+  });
+}
+
 function initTopbarScrollShadow() {
   const topbar = document.querySelector('.topbar');
   if (!topbar) return;
@@ -666,3 +710,4 @@ renderTurnstileWidget();
 initContactForm();
 initReveal();
 initTopbarScrollShadow();
+initSystemLightbox();
