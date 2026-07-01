@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CatarSys Automatización</title>
+    <meta
+      name="description"
+      content="CatarSys Automatización desarrolla plataformas web, aplicaciones móviles, automatización de procesos e integraciones empresariales."
+    />
+    <meta name="theme-color" content="#325B63" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      window.onTurnstileLoad = function () {
+        window.__turnstileReady = true;
+        if (typeof window.renderTurnstileWidget === 'function') {
+          window.renderTurnstileWidget();
+        }
+      };
+    </script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" id="inicio">
+        <div class="container topbar-inner">
+          <a href="#inicio" class="brand" aria-label="Ir al inicio">
+            <img src="assets/logo-catarsys.png" alt="Logo CatarSys Automatización" class="brand-logo" />
+            <div>
+              <span class="brand-title">CatarSys</span>
+              <span class="brand-subtitle">Automatización</span>
+            </div>
+          </a>
+
+          <nav class="nav" aria-label="Principal">
+            <a href="#servicios">Servicios</a>
+            <a href="#sistemas">Sistemas</a>
+            <a href="#whatsapp">WhatsApp</a>
+            <a href="#clientes">Clientes</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+
+          <div class="topbar-actions">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar modo claro u oscuro">
+              <span class="theme-toggle-icon icon" data-icon="moon" aria-hidden="true"></span>
+              <span class="theme-toggle-text">Modo</span>
+            </button>
+            <a href="#contacto" class="btn btn-primary btn-sm">
+              <span class="icon" data-icon="send" aria-hidden="true"></span>
+              Solicitar propuesta
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section">
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <span class="eyebrow">Soluciones digitales a la medida</span>
+              <h1 class="hero-headline">Automatizar, integrar y crecer con soluciones limpias, seguras y escalables.</h1>
+              <p class="hero-text">
+                En CatarSys desarrollamos plataformas web, aplicaciones móviles, automatización de procesos e integraciones empresariales alineadas a procesos reales de negocio.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#sistemas" class="btn btn-primary">
+                  <span class="icon" data-icon="layout-dashboard" aria-hidden="true"></span>
+                  Ver sistemas
+                </a>
+                <a href="#contacto" class="btn btn-secondary">
+                  <span class="icon" data-icon="message-circle" aria-hidden="true"></span>
+                  Hablemos de su proyecto
+                </a>
+              </div>
+
+              <div class="hero-points">
+                <article>
+                  <span class="point-icon icon" data-icon="code" aria-hidden="true"></span>
+                  <strong>Software a la medida</strong>
+                  <span>Procesos, dashboards, portales y operación empresarial.</span>
+                </article>
+                <article>
+                  <span class="point-icon icon" data-icon="workflow" aria-hidden="true"></span>
+                  <strong>Integración empresarial</strong>
+                  <span>APIs, mensajería, automatización y reducción de trabajo manual.</span>
+                </article>
+                <article>
+                  <span class="point-icon icon" data-icon="shield-check" aria-hidden="true"></span>
+                  <strong>Implementación profesional</strong>
+                  <span>Diseño claro, seguridad, mantenimiento y evolución continua.</span>
+                </article>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="hero-card stats-card">
+                <div class="stats-card-top">
+                  <span class="eyebrow small">Enfoque de trabajo</span>
+                  <h2>Soluciones pensadas para operación real</h2>
+                </div>
+                <div class="stats-grid">
+                  <div>
+                    <span class="metric-heading">
+                      <span class="metric">Web</span>
+                      <span class="stat-icon icon" data-icon="monitor" aria-hidden="true"></span>
+                    </span>
+                    <small>Plataformas corporativas</small>
+                  </div>
+                  <div>
+                    <span class="metric-heading">
+                      <span class="metric">Mobile</span>
+                      <span class="stat-icon icon" data-icon="smartphone" aria-hidden="true"></span>
+                    </span>
+                    <small>Android y iOS</small>
+                  </div>
+                  <div>
+                    <span class="metric-heading">
+                      <span class="metric">APIs</span>
+                      <span class="stat-icon icon" data-icon="plug" aria-hidden="true"></span>
+                    </span>
+                    <small>Integración y automatización</small>
+                  </div>
+                  <div>
+                    <span class="metric-heading">
+                      <span class="metric">BI</span>
+                      <span class="stat-icon icon" data-icon="bar-chart" aria-hidden="true"></span>
+                    </span>
+                    <small>Analítica operativa</small>
+                  </div>
+                </div>
+                <div class="stats-bar">
+                  <span class="bar bar-1"></span>
+                  <span class="bar bar-2"></span>
+                  <span class="bar bar-3"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="carousel-section section section-tight" id="presentacion">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Presentación visual</span>
+              <h2>Carrusel principal</h2>
+              <p>Las 5 imágenes actuales son placeholders para que luego las reemplaces por fotografías, renders o banners comerciales.</p>
+            </div>
+
+            <div class="carousel reveal" aria-label="Carrusel principal de imágenes">
+              <div class="carousel-track" id="carouselTrack"></div>
+              <button class="carousel-btn prev" id="carouselPrev" aria-label="Imagen anterior">
+                <span class="icon" data-icon="chevron-left" aria-hidden="true"></span>
+              </button>
+              <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente imagen">
+                <span class="icon" data-icon="chevron-right" aria-hidden="true"></span>
+              </button>
+              <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="servicios">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Qué hacemos</span>
+              <h2>Servicios clave</h2>
+              <p>Diseñamos e implementamos soluciones digitales alineadas a procesos reales de negocio, priorizando experiencia de usuario, seguridad y escalabilidad.</p>
+            </div>
+
+            <div class="service-grid" id="servicesGrid"></div>
+          </div>
+        </section>
+
+      
+
+        <section class="section" id="sistemas">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Nuestros sistemas</span>
+              <h2>Productos y soluciones implementadas</h2>
+              <p>Incluye capturas de pantalla placeholder, descripciones clave y botones listos para que coloques tus enlaces reales de demo, App Store o Play Store.</p>
+            </div>
+
+            <div class="systems-grid" id="systemsGrid"></div>
+          </div>
+        </section>
+
+        <section class="section" id="whatsapp">
+          <div class="container whatsapp-panel reveal">
+            <div class="panel-copy">
+              <span class="eyebrow">Integración con WhatsApp</span>
+              <h2>Mensajería empresarial integrada con WhatsApp Business Platform</h2>
+              <p>
+                CatarSys ofrece integración de soluciones empresariales con servicios de mensajería mediante WhatsApp Business Platform, permitiendo automatizar notificaciones, invitaciones, recordatorios y comunicaciones operativas.
+              </p>
+              <p>
+                Entre los casos de uso se incluyen envíos de enlaces personalizados, confirmaciones, campañas de comunicación interna y distribución de mensajes relacionados con procesos empresariales, incluyendo medición de clima organizacional y encuestas corporativas.
+              </p>
+              <div class="whatsapp-actions">
+                <a id="whatsappCta" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+                  <span class="icon" data-icon="message-circle" aria-hidden="true"></span>
+                  Escribir por WhatsApp
+                </a>
+                <a href="#contacto" class="btn btn-secondary">
+                  <span class="icon" data-icon="workflow" aria-hidden="true"></span>
+                  Solicitar integración
+                </a>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3>Casos de uso frecuentes</h3>
+              <ul id="useCasesList"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-tight" id="clientes">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Clientes</span>
+              <h2>Empresas que han confiado en nosotros</h2>
+              <p>Trabajamos con organizaciones que buscan soluciones tecnológicas útiles, personalizadas y alineadas a sus procesos de negocio.</p>
+            </div>
+
+            <div class="client-highlights reveal">
+              <span>MEGASOLUCIONES</span>
+              <span>JUST-LINK</span>
+              <span>CLÍNICAS CRISTAL</span>
+            </div>
+
+            <div class="logo-marquee reveal" aria-label="Cinta de logos de clientes">
+              <div class="logo-track" id="logoTrackA"></div>
+              <div class="logo-track" id="logoTrackB" aria-hidden="true"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Por qué CatarSys</span>
+              <h2>Más que desarrollo, una solución orientada a negocio</h2>
+            </div>
+
+            <div class="feature-grid reveal">
+              <article class="feature-card">
+                <span class="feature-icon icon" data-icon="target" aria-hidden="true"></span>
+                <h3>Enfoque operativo</h3>
+                <p>El diseño de cada solución parte de procesos reales, fricciones operativas y objetivos concretos.</p>
+              </article>
+              <article class="feature-card">
+                <span class="feature-icon icon" data-icon="plug" aria-hidden="true"></span>
+                <h3>Integración limpia</h3>
+                <p>Conectamos sistemas internos, APIs de terceros, mensajería y paneles de seguimiento sin complejidad innecesaria.</p>
+              </article>
+              <article class="feature-card">
+                <span class="feature-icon icon" data-icon="trending-up" aria-hidden="true"></span>
+                <h3>Escalabilidad práctica</h3>
+                <p>Construimos pensando en crecimiento, mantenibilidad y continuidad del negocio.</p>
+              </article>
+              <article class="feature-card">
+                <span class="feature-icon icon" data-icon="sparkles" aria-hidden="true"></span>
+                <h3>Experiencia profesional</h3>
+                <p>Interfaces claras, navegación consistente y componentes listos para evolucionar con la marca.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contacto">
+          <div class="container contact-grid">
+            <div class="contact-copy reveal">
+              <span class="eyebrow">Contacto</span>
+              <h2>Conversemos sobre tu proyecto o una mejora puntual</h2>
+              <p>
+                Esta sección ya está preparada para integrarse con tu API de envío de mensajes. Solo reemplaza el endpoint en el archivo <strong>script.js</strong>.
+              </p>
+
+              <div class="contact-points">
+                <div>
+                  <span class="contact-icon icon" data-icon="mail" aria-hidden="true"></span>
+                  <strong>Correo</strong>
+                  <span>ventas@catarsysdev.com</span>
+                </div>
+                <div>
+                  <span class="contact-icon icon" data-icon="message-circle" aria-hidden="true"></span>
+                  <strong>WhatsApp</strong>
+                  <span>+502 4624 9172</span>
+                </div>
+                <div>
+                  <span class="contact-icon icon" data-icon="server" aria-hidden="true"></span>
+                  <strong>Implementación</strong>
+                  <span>HTML, CSS y JS estático listo para bucket S3</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-card reveal">
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                  <label>
+                    <span>Nombre</span>
+                    <input type="text" name="nombre" placeholder="Tu nombre" required />
+                  </label>
+                  <label>
+                    <span>Empresa</span>
+                    <input type="text" name="empresa" placeholder="Tu empresa" />
+                  </label>
+                </div>
+                <div class="form-row">
+                  <label>
+                    <span>Correo</span>
+                    <input type="email" name="correo" placeholder="nombre@empresa.com" required />
+                  </label>
+                  <label>
+                    <span>Teléfono</span>
+                    <input type="tel" name="telefono" placeholder="Tu teléfono" />
+                  </label>
+                </div>
+                <label>
+                  <span>Asunto</span>
+                  <input type="text" name="asunto" placeholder="Cuéntanos brevemente qué necesitas" required />
+                </label>
+                <label>
+                  <span>Mensaje</span>
+                  <textarea name="mensaje" rows="6" placeholder="Escribe tu mensaje o sugerencia" required></textarea>
+                </label>
+                <div class="turnstile-field">
+                  <div id="turnstileWidget" class="turnstile-widget" aria-label="Verificación Cloudflare Turnstile"></div>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">
+                    <span class="icon" data-icon="send" aria-hidden="true"></span>
+                    Enviar mensaje
+                  </button>
+                  <p id="formStatus" class="form-status" aria-live="polite"></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div>
+            <strong>CatarSys Automatización</strong>
+            <p>Soluciones digitales a la medida para empresas que necesitan automatizar, integrar y crecer.</p>
+          </div>
+          <div class="footer-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#sistemas">Sistemas</a>
+            <a href="#clientes">Clientes</a>
+            <a href="#contacto">Contacto</a>
+          </div>
+        </div>
+      </footer>
+
+      <a id="whatsappFloat" class="whatsapp-float" href="#" target="_blank" rel="noopener noreferrer" aria-label="Abrir conversación en WhatsApp">
+        <span class="icon" data-icon="message-circle" aria-hidden="true"></span>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+
+    <script data-cfasync="false" src="config.js"></script>
+    <script data-cfasync="false" src="script.js"></script>
+    <script data-cfasync="false" src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad" async defer></script>
+  </body>
+</html>
