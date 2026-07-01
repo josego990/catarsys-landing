@@ -970,8 +970,9 @@ body.dark .client-highlights span {
 
 .system-shot {
   aspect-ratio: 16 / 10;
-  object-fit: cover;
+  object-fit: contain;
   width: 100%;
+  background: var(--surface-2);
 }
 
 .system-shot-zoom {
