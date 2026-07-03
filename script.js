@@ -118,8 +118,8 @@ const CONFIG = {
       tags: ['Web', 'Dashboards', 'Clima laboral', 'Analítica'],
       bullets: ['Gestión de encuestas y medición', 'Tableros con resultados', 'Procesos internos y comunicación operativa'],
       links: [
-        { label: 'Ver demo', url: 'https://justlink360.net', primary: true },
-        { label: 'Sitio corporativo', url: 'https://example.com/justlink360-demo' }
+        { label: 'Ver demo', url: 'https://justlink360.net/#/', primary: true },
+        { label: 'Sitio corporativo', url: 'https://just-link.net' }
       ]
     },
     {
@@ -131,8 +131,8 @@ const CONFIG = {
       tags: ['Web', 'Clínicas', 'Gestión', 'Operación'],
       bullets: ['Control operativo', 'Seguimiento de expedientes', 'Flujos internos y trazabilidad'],
       links: [
-        { label: 'Ver demo', url: 'https://example.com/demo-clinicas', primary: true },
-        { label: 'Solicitar acceso', url: '#contacto' }
+        { label: 'Ver demo', url: '', primary: true },
+        
       ]
     }
   ]
